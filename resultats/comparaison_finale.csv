@@ -1,0 +1,13 @@
+categorie,famille,temps_construction_s,taille_modele_mo,methode,segmentation,auroc_image,auroc_pixel,dice,iou,fausses_alarmes,dice_avec_porte,fausses_alarmes_avec_porte,temps_ms_par_image,taille_banque_patchs,n_patchs_avant_coreset,auroc_image_carte_entiere
+carpet,texture,0.0,0.0,chaîne classique retenue (étape 4),c,0.811,0.9075,0.2738,0.1852,0.7143,0.168,0.0357,160.5,,,
+carpet,texture,0.0,0.0,chaîne classique seuil (a),a,0.811,0.9075,0.4173,0.2971,0.7143,0.2433,0.0357,160.5,,,
+carpet,texture,103.43,9.39,PatchCore 1 % (défaut de l'article),a,0.9751,0.9907,0.2457,0.1507,0.8929,0.2457,0.5357,210.09,2293.0,229376.0,0.9751
+grid,texture,0.0,0.0,chaîne classique retenue (étape 4),b,0.985,0.9095,0.4152,0.2866,1.0,0.4135,0.0952,16.7,,,
+grid,texture,0.0,0.0,chaîne classique seuil (a),a,0.985,0.9095,0.1716,0.1009,0.1905,0.1602,0.0952,16.7,,,
+grid,texture,96.14,8.85,PatchCore 1 % (défaut de l'article),a,0.99,0.9787,0.2388,0.1401,0.4286,0.2354,0.0952,200.56,2160.0,216064.0,0.99
+bottle,objet,0.04,0.52,chaîne classique retenue (étape 4),c,0.9643,0.8863,0.4674,0.3504,0.4,0.4627,0.15,138.9,,,
+bottle,objet,0.04,0.52,chaîne classique seuil (a),a,0.9643,0.8863,0.4634,0.3534,0.4,0.4621,0.15,138.9,,,
+bottle,objet,71.25,7.0,PatchCore 1 % (défaut de l'article),a,1.0,0.9823,0.5149,0.3628,0.6,0.5149,0.05,201.15,1710.0,171008.0,1.0
+hazelnut,objet,0.08,0.52,chaîne classique retenue (étape 4),c,0.7082,0.8317,0.2587,0.1795,0.3,0.1218,0.1,235.9,,,
+hazelnut,objet,0.08,0.52,chaîne classique seuil (a),a,0.7082,0.8317,0.1882,0.1229,0.3,0.1145,0.1,235.9,,,
+hazelnut,objet,165.86,13.13,PatchCore 1 % (défaut de l'article),a,1.0,0.9677,0.4418,0.3038,0.15,0.4418,0.05,217.81,3205.0,320512.0,1.0
