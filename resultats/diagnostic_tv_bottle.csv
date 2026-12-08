@@ -1,0 +1,6 @@
+carte,auroc_image,auroc_pixel,defaut_sous_mediane_saine
+brute,0.989,0.78,0.185
+gaussien,0.964,0.886,0.051
+tv0.5,0.988,0.807,0.159
+tv1.0,0.988,0.82,0.139
+tv2.0,0.986,0.838,0.111
