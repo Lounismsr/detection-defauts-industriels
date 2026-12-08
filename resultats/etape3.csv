@@ -1,0 +1,14 @@
+etape,categorie,famille,methode,reglage,auroc_image,auroc_pixel,auroc_pixel_masque,nb_pics_moyen,temps_ajustement_s,temps_inference_ms_par_image
+2,carpet,texture,gaussien par pixel,sans prétraitement,0.3166,0.5407,,,0.11,1.3
+3,carpet,texture,Fourier + énergie locale,seuil pics = 2.0,0.7669,0.8565,,41.7,8.76,31.9
+3,carpet,texture,Fourier + énergie locale,seuil pics = 2.5,0.7195,0.8486,,12.9,8.41,31.6
+3,carpet,texture,Fourier + énergie locale,seuil pics = 3.0,0.7203,0.8445,,8.4,8.33,31.5
+3,carpet,texture,Fourier + énergie locale,sans filtrage (témoin),0.4635,0.7931,,0.0,5.09,18.5
+2,grid,texture,gaussien par pixel,sans prétraitement,0.7327,0.6571,,,0.12,1.1
+3,grid,texture,Fourier + énergie locale,seuil pics = 2.0,0.9741,0.8916,,299.4,10.89,41.5
+3,grid,texture,Fourier + énergie locale,seuil pics = 2.5,0.9733,0.8824,,256.4,10.27,38.9
+3,grid,texture,Fourier + énergie locale,seuil pics = 3.0,0.9758,0.8596,,177.1,9.61,36.9
+3,grid,texture,Fourier + énergie locale,sans filtrage (témoin),0.7719,0.6856,,0.0,4.42,19.3
+2,bottle,objet,gaussien par pixel,sans prétraitement,0.9714,0.9282,0.8877,,0.08,1.1
+2,hazelnut,objet,gaussien par pixel,sans prétraitement,0.5536,0.7023,0.8815,,0.16,1.1
+3,hazelnut,objet,recalage + gaussien par pixel,barycentre + axe principal,0.4411,0.6663,0.8487,,4.17,10.7
