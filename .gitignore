@@ -1,0 +1,11 @@
+# images MVTec AD : jamais sur GitHub
+mvtec_ad/
+data_mvtec_ad/
+archives/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+index_mvtec.csv
+
+# Exception : on garde les figures produites par les notebooks
+!figures/
